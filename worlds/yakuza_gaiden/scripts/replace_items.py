@@ -116,9 +116,8 @@ def randomize_encounter(row, fight_id, entries_by_fight_id, pools):
     else:
         tags = original["_tags"]
 
-        if "na" in tags:
+        if "invalid" in tags:
             return False
-
         if "ally" in tags:
             category = "ally"
         elif "boss" in tags:

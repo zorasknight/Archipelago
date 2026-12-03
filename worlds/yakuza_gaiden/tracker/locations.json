@@ -168,7 +168,7 @@
         "name": "Wire 18 Construction Lot north end Central St.", "sections": [ { "name": "[Yo] Wire 18 Construction Lot north end Central St." } ], "map_locations": [ { "map": "yokohama", "x": 1270, "y": 480 } ]
     },
     {
-        "name": "Wire 19 Love Magic Sign Romance St.", "sections": [ { "name": "[Yo] Wire 19 Love Magic Sign Romance St." } ], "map_locations": [ { "map": "yokohama", "x": 740, "y": 950 } ]
+        "name": "Wire 19 Love Magic Sign Romance St.", "sections": [ { "name": "[Yo] Wire 19 Love Magic Sign Romance St." } ], "map_locations": [ { "map": "yokohama", "x": 1710, "y": 950 } ]
     },
     {
         "name": "Wire 20 Bike on side path of Hello Work Central St.", "sections": [ { "name": "[Yo] Wire 20 Bike on side path of Hello Work Central St." } ], "map_locations": [ { "map": "yokohama", "x": 1280, "y": 840 } ]

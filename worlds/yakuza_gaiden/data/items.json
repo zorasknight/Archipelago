@@ -183,6 +183,56 @@
     "purchase_price": "1000",
     "purchase_points": "0"
   },
+  "style_change_unlock": {
+    "label": "Style Change Unlock",
+    "item_id": "6315",
+    "tags": [
+      "IMPORTANT",
+      "ABILITY_KEY"
+    ],
+    "purchase_price": "1000",
+    "purchase_points": "0"
+  },
+  "hornet_unlock_license": {
+    "label": "Hornet Unlock License",
+    "item_id": "6316",
+    "tags": [
+      "IMPORTANT",
+      "ABILITY_KEY"
+    ],
+    "purchase_price": "1000",
+    "purchase_points": "0"
+  },
+  "firefly_unlock_license": {
+    "label": "Firefly Unlock License",
+    "item_id": "6317",
+    "tags": [
+      "IMPORTANT",
+      "ABILITY_KEY"
+    ],
+    "purchase_price": "1000",
+    "purchase_points": "0"
+  },
+  "serpent_unlock_license": {
+    "label": "Serpent Unlock License",
+    "item_id": "6318",
+    "tags": [
+      "IMPORTANT",
+      "ABILITY_KEY"
+    ],
+    "purchase_price": "1000",
+    "purchase_points": "0"
+  },
+  "yokohama_grapple_license": {
+    "label": "Yokohama Grapple License",
+    "item_id": "6319",
+    "tags": [
+      "IMPORTANT",
+      "GRAPPLE_KEY"
+    ],
+    "purchase_price": "1000",
+    "purchase_points": "0"
+  },
   "colosseum_boutique_vip_shop_unlock": {
     "label": "Colosseum Boutique VIP Shop Unlock",
     "item_id": "6299",
