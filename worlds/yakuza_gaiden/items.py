@@ -40,6 +40,8 @@ CLASSIFICATION_MAP = {
 
 OPTION_TAG_RULES = {
     "POCKET_CIRCUIT": "pocket_circuit",
+    "GRAPPLE_KEY": "grapple_key",
+    "ABILITY_KEY": "ability_key",
     "MINIGAME_SHOP_KEY": "minigame_shop_key",
     "SHOP_KEY": "shop_key",
     "MINIGAMES": "minigames",

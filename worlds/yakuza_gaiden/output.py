@@ -34,8 +34,11 @@ OPTION_EXPORT_MAP = {
     "randomize_enemy_stats": "randomize_enemy_stats",
     "intro_skip": "intro_skip",
     "shop_key": "shop_key",
+    "ability_key": "ability_key",
+    "grapple_key": "grapple_key",
     "minigame_shop_key": "minigame_shop_key",
     "pocket_circuit": "pocket_circuit",
+
     "skill_money_min": "skill_money_min",
     "skill_money_max": "skill_money_max",
 
@@ -88,7 +91,8 @@ OPTION_EXPORT_MAP = {
     "enemy_randomizer": "enemy_randomizer",
     "boss_randomizer": "boss_randomizer",
     "boss_risk": "boss_risk",
-    "special_risk": "special_risk"
+    "special_risk": "special_risk",
+    "hint": "hint"
 }
 
 LOCATION_NAME_TO_DATA = {

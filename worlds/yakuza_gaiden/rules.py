@@ -524,6 +524,21 @@ def set_all_location_rules(world: YakuzaGaiden) -> None:
             elif "COLOSSEUM_1" in tags and "CASINO" in tags:
                 world.set_rule( location, colo_toba_unlock )
 
+    if world.options.grapple_key:
+    
+        yokohama_grapple_unlock = (Has("Yokohama Grapple License"))
+    
+        for location in world.get_locations():
+            location_data = LOCATION_NAME_TO_DATA.get(location.name)
+                
+            if location_data is None:
+                continue
+    
+            tags = location_data.get("tags", "").upper()
+
+            if "YOKOHAMA" in tags and ("WIRE" in tags or "PROGRESSIVE WIRE" in tags):
+                    world.set_rule( location, yokohama_grapple_unlock )
+
 
     if world.options.shop_key:
 

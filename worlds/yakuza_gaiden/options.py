@@ -75,6 +75,24 @@ class AkameTasks(Toggle):
     display_name = "Enable Akame Task Checks"
     default = True
 
+class GrappleKey(Toggle):
+    """
+    Restricts Grapple items per region.
+    Currently only Yokohama, affects both progressive and standard grapple items.
+    """
+
+    display_name = "Enable Grapple Licenses"
+    default = True
+
+class AbilityKey(Toggle):
+    """
+    Randomizes in Kiryu's agent abilities such as the Hornet Drones, Cigarette Bombs, or Serpent Shoes, as well as the ability to swap styles.
+    This does not include the Spider Wire ability.
+    """
+
+    display_name = "Enable Agent Ability Locks"
+    default = True
+
 class AkameFetch(Toggle):
     """
     Toggle Akame Fetch Quests giving items, these are the quests where you give an item gift to the person for a reward, Excluding the special 8 progression checks.
@@ -258,6 +276,17 @@ class BossRandomizer(Toggle):
     display_name = "Boss Randomization"
     default = False
 
+
+class Hint(Choice):
+    """
+    Determines what is hinted automatically for the player.
+    This includes shops one first purchase, or interacting with tasks/substories.
+    """
+    display_name = "Hint Settings"
+    default = 0
+    option_hint_all = 0
+    option_hint_progressive = 1
+    option_hint_none = 2
 
 class MaxGoldenBallCount(Range):
     """
@@ -715,6 +744,8 @@ class YakuzaGaidenOptions(PerGameCommonOptions):
     intro_skip: IntroSkip
     randomize_enemy_stats: RandomizeEnemyStats
     progressive_grapple_items: ProgressiveGrappleItems
+    grapple_key: GrappleKey
+    ability_key: AbilityKey
     trap_chance: TrapChance
     golden_ball_wincon: GoldenBallWincon
     defeat_shishido_wincon: DefeatShishidoWincon
@@ -765,11 +796,12 @@ class YakuzaGaidenOptions(PerGameCommonOptions):
     boss_randomizer: BossRandomizer
     boss_risk: BossRisk
     special_risk: SpecialRisk
+    hint: Hint
 
 option_groups = [
     OptionGroup(
         "Primary Settings",
-        [Substory, AkameTasks, ShopKey, MinigameKey, PocketCircuit, Minigames, ProgressiveSkills, IntroSkip, RandomizeEnemyStats, ProgressiveGrappleItems, TrapChance],
+        [Substory, AkameTasks, ShopKey, MinigameKey, PocketCircuit, Minigames, ProgressiveSkills, IntroSkip, AbilityKey, GrappleKey, RandomizeEnemyStats, ProgressiveGrappleItems, Hint, TrapChance],
     ),
     OptionGroup(
         "Win Conditions",
