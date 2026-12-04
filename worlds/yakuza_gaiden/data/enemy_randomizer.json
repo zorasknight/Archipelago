@@ -1690,7 +1690,8 @@
       "fight_name": "aston_side_btl08_0100_000_1",
       "human_name": "Otomo",
       "tags": [
-        "boss"
+        "boss",
+        "na"
       ]
     },
     {
@@ -2053,7 +2054,8 @@
       "human_name": "Man in a Suit",
       "tags": [
         "boss",
-        "na"
+        "na",
+        "invalid"
       ]
     },
     {
@@ -2584,7 +2586,8 @@
       "fight_name": "aston_btl01_0700_000_1",
       "human_name": "Masked Man A",
       "tags": [
-        "enemy"
+        "enemy",
+        "invalid"
       ]
     },
     {
@@ -2596,7 +2599,8 @@
       "fight_name": "aston_btl01_0700_000_2",
       "human_name": "Masked Man B",
       "tags": [
-        "enemy"
+        "enemy",
+        "invalid"
       ]
     },
     {
@@ -2608,7 +2612,8 @@
       "fight_name": "aston_btl01_0700_000_3",
       "human_name": "Masked Man C",
       "tags": [
-        "enemy"
+        "enemy",
+        "invalid"
       ]
     },
     {
@@ -2620,7 +2625,8 @@
       "fight_name": "aston_btl01_0700_000_4",
       "human_name": "Masked Man D",
       "tags": [
-        "enemy"
+        "enemy",
+        "invalid"
       ]
     },
     {
@@ -2632,7 +2638,8 @@
       "fight_name": "aston_btl01_0700_000_5",
       "human_name": "Masked Man E",
       "tags": [
-        "enemy"
+        "enemy",
+        "invalid"
       ]
     },
     {
@@ -2644,7 +2651,8 @@
       "fight_name": "aston_btl01_0700_000_6",
       "human_name": "Masked Man F",
       "tags": [
-        "enemy"
+        "enemy",
+        "invalid"
       ]
     },
     {
@@ -2656,7 +2664,8 @@
       "fight_name": "aston_btl01_0700_000_7",
       "human_name": "Masked Man G",
       "tags": [
-        "enemy"
+        "enemy",
+        "invalid"
       ]
     },
     {
@@ -2668,7 +2677,8 @@
       "fight_name": "aston_btl01_0700_000_8",
       "human_name": "Masked Man H",
       "tags": [
-        "enemy"
+        "enemy",
+        "invalid"
       ]
     },
     {
