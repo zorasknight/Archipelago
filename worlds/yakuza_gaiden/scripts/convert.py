@@ -92,6 +92,7 @@ def main(base_dir=None):
     shutil.copy2(ASSETS / "items.json", BIN_OUTPUT / "items.json")
     shutil.copy2(ASSETS / "locations.json", BIN_OUTPUT / "locations.json")
     shutil.copy2(ASSETS / "options.json", BIN_OUTPUT / "options.json")
+    shutil.copy2(ASSETS / "timeline_state.json", BIN_OUTPUT / "timeline_state.json")
     
 
     zip_path = shutil.make_archive( base_name=str(BIN_OUTPUT), format="zip", root_dir=BIN_OUTPUT.parent, base_dir=BIN_OUTPUT.name, )
