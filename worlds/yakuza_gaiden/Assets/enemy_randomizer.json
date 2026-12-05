@@ -1690,7 +1690,8 @@
       "fight_name": "aston_side_btl08_0100_000_1",
       "human_name": "Otomo",
       "tags": [
-        "boss"
+        "boss",
+        "na"
       ]
     },
     {
@@ -2040,7 +2041,8 @@
       "human_name": "Homare Nishitani",
       "tags": [
         "boss",
-        "na"
+        "na",
+        "invalid"
       ]
     },
     {
@@ -2053,7 +2055,8 @@
       "human_name": "Man in a Suit",
       "tags": [
         "boss",
-        "na"
+        "na",
+        "invalid"
       ]
     },
     {
@@ -2063,6 +2066,32 @@
       "equip_l": 1391,
       "equip_r": 0,
       "fight_name": "aston_btl03_0200_000_1",
+      "human_name": "Homare Nishitani",
+      "tags": [
+        "boss",
+        "na"
+      ]
+    },
+    {
+      "fight_id": 6895,
+      "ctrltype": 146,
+      "chara": 23257,
+      "equip_l": 1391,
+      "equip_r": 0,
+      "fight_name": "aston_btl04_0600_000_1",
+      "human_name": "Homare Nishitani",
+      "tags": [
+        "boss",
+        "na"
+      ]
+    },
+    {
+      "fight_id": 7662,
+      "ctrltype": 146,
+      "chara": 23406,
+      "equip_l": 645,
+      "equip_r": 0,
+      "fight_name": "aston_btl05_0100_000_42",
       "human_name": "Homare Nishitani",
       "tags": [
         "boss",
@@ -2080,6 +2109,46 @@
       "tags": [
         "boss",
         "na"
+      ]
+    },
+    {
+      "fight_id": 7551,
+      "ctrltype": 181,
+      "chara": 23329,
+      "equip_l": 0,
+      "equip_r": 0,
+      "fight_name": "aston_btl05_0100_000_9",
+      "human_name": "Kosei Shishido",
+      "tags": [
+        "boss",
+        "na"
+      ]
+    },
+        {
+      "fight_id": 7655,
+      "ctrltype": 181,
+      "chara": 23329,
+      "equip_l": 0,
+      "equip_r": 0,
+      "fight_name": "aston_btl05_0100_000_35",
+      "human_name": "Kosei Shishido",
+      "tags": [
+        "boss",
+        "na"
+      ]
+    },
+    {
+      "fight_id": 7668,
+      "ctrltype": 181,
+      "chara": 23329,
+      "equip_l": 0,
+      "equip_r": 0,
+      "fight_name": "aston_btl05_0100_000_48",
+      "human_name": "Kosei Shishido",
+      "tags": [
+        "boss",
+        "na",
+        "invalid"
       ]
     },
     {
@@ -2144,8 +2213,7 @@
       "human_name": "M-NSK",
       "tags": [
         "boss",
-        "special",
-        "na"
+        "special"
       ]
     },
     {
@@ -2158,8 +2226,7 @@
       "human_name": "M-RYJ",
       "tags": [
         "boss",
-        "special",
-        "na"
+        "special"
       ]
     },
     {
@@ -2172,8 +2239,7 @@
       "human_name": "M-MIN",
       "tags": [
         "boss",
-        "special",
-        "na"
+        "special"
       ]
     },
     {
@@ -2186,8 +2252,7 @@
       "human_name": "M-DIG",
       "tags": [
         "boss",
-        "special",
-        "na"
+        "special"
       ]
     },
     {
@@ -2200,8 +2265,7 @@
       "human_name": "M-AIZ",
       "tags": [
         "boss",
-        "special",
-        "na"
+        "special"
       ]
     },
     {
@@ -2214,8 +2278,7 @@
       "human_name": "M-IWM",
       "tags": [
         "boss",
-        "special",
-        "na"
+        "special"
       ]
     },
     {
@@ -2518,7 +2581,8 @@
       "fight_name": "aston_btl01_0700_000_1",
       "human_name": "Masked Man A",
       "tags": [
-        "enemy"
+        "enemy",
+        "invalid"
       ]
     },
     {
@@ -2530,7 +2594,8 @@
       "fight_name": "aston_btl01_0700_000_2",
       "human_name": "Masked Man B",
       "tags": [
-        "enemy"
+        "enemy",
+        "invalid"
       ]
     },
     {
@@ -2542,7 +2607,8 @@
       "fight_name": "aston_btl01_0700_000_3",
       "human_name": "Masked Man C",
       "tags": [
-        "enemy"
+        "enemy",
+        "invalid"
       ]
     },
     {
@@ -2554,7 +2620,8 @@
       "fight_name": "aston_btl01_0700_000_4",
       "human_name": "Masked Man D",
       "tags": [
-        "enemy"
+        "enemy",
+        "invalid"
       ]
     },
     {
@@ -2566,7 +2633,8 @@
       "fight_name": "aston_btl01_0700_000_5",
       "human_name": "Masked Man E",
       "tags": [
-        "enemy"
+        "enemy",
+        "invalid"
       ]
     },
     {
@@ -2578,7 +2646,8 @@
       "fight_name": "aston_btl01_0700_000_6",
       "human_name": "Masked Man F",
       "tags": [
-        "enemy"
+        "enemy",
+        "invalid"
       ]
     },
     {
@@ -2590,7 +2659,8 @@
       "fight_name": "aston_btl01_0700_000_7",
       "human_name": "Masked Man G",
       "tags": [
-        "enemy"
+        "enemy",
+        "invalid"
       ]
     },
     {
@@ -2602,7 +2672,8 @@
       "fight_name": "aston_btl01_0700_000_8",
       "human_name": "Masked Man H",
       "tags": [
-        "enemy"
+        "enemy",
+        "invalid"
       ]
     },
     {
@@ -2898,7 +2969,7 @@
       "ctrltype": 51,
       "chara": 0,
       "equip_l": 0,
-      "equip_r": 1558,
+      "equip_r": 0,
       "fight_name": "aston_btl02_0700_000_1",
       "human_name": "Inagaki",
       "tags": [
@@ -4170,7 +4241,7 @@
       "ctrltype": 51,
       "chara": 23802,
       "equip_l": 0,
-      "equip_r": 1558,
+      "equip_r": 0,
       "fight_name": "aston_btl04_0200_000_15",
       "human_name": "Shinoda",
       "tags": [
@@ -4194,7 +4265,7 @@
       "ctrltype": 51,
       "chara": 23803,
       "equip_l": 0,
-      "equip_r": 1558,
+      "equip_r": 0,
       "fight_name": "aston_btl04_0200_000_17",
       "human_name": "Nagano",
       "tags": [
@@ -4254,7 +4325,7 @@
       "ctrltype": 51,
       "chara": 23807,
       "equip_l": 0,
-      "equip_r": 1558,
+      "equip_r": 0,
       "fight_name": "aston_btl04_0200_000_22",
       "human_name": "Kikuchi",
       "tags": [
@@ -4266,7 +4337,7 @@
       "ctrltype": 51,
       "chara": 23808,
       "equip_l": 0,
-      "equip_r": 1558,
+      "equip_r": 0,
       "fight_name": "aston_btl04_0200_000_23",
       "human_name": "Miyazaki",
       "tags": [
@@ -4278,7 +4349,7 @@
       "ctrltype": 51,
       "chara": 23809,
       "equip_l": 0,
-      "equip_r": 1558,
+      "equip_r": 0,
       "fight_name": "aston_btl04_0200_000_24",
       "human_name": "Kumagai",
       "tags": [
@@ -4470,7 +4541,7 @@
       "ctrltype": 51,
       "chara": 23925,
       "equip_l": 0,
-      "equip_r": 1558,
+      "equip_r": 0,
       "fight_name": "aston_btl04_0300_000_24",
       "human_name": "Iizuka",
       "tags": [
@@ -4506,7 +4577,7 @@
       "ctrltype": 51,
       "chara": 23932,
       "equip_l": 0,
-      "equip_r": 1558,
+      "equip_r": 0,
       "fight_name": "aston_btl04_0300_000_27",
       "human_name": "Hotta",
       "tags": [
@@ -4650,7 +4721,7 @@
       "ctrltype": 51,
       "chara": 23796,
       "equip_l": 0,
-      "equip_r": 1558,
+      "equip_r": 0,
       "fight_name": "aston_btl04_0400_000_18",
       "human_name": "Yoshinaga",
       "tags": [
@@ -5190,7 +5261,7 @@
       "ctrltype": 143,
       "chara": 23307,
       "equip_l": 0,
-      "equip_r": 1558,
+      "equip_r": 0,
       "fight_name": "aston_btl02_0700_000_32",
       "human_name": "Ukita",
       "tags": [
@@ -5274,7 +5345,7 @@
       "ctrltype": 51,
       "chara": 24344,
       "equip_l": 0,
-      "equip_r": 1558,
+      "equip_r": 0,
       "fight_name": "aston_btl05_0200_000_13",
       "human_name": "Horiuchi",
       "tags": [
@@ -5346,7 +5417,7 @@
       "ctrltype": 51,
       "chara": 24334,
       "equip_l": 0,
-      "equip_r": 1558,
+      "equip_r": 0,
       "fight_name": "aston_btl05_0250_000_12",
       "human_name": "Morita",
       "tags": [
@@ -5358,7 +5429,7 @@
       "ctrltype": 51,
       "chara": 24335,
       "equip_l": 0,
-      "equip_r": 1558,
+      "equip_r": 0,
       "fight_name": "aston_btl05_0250_000_13",
       "human_name": "Narita",
       "tags": [
@@ -5502,7 +5573,7 @@
       "ctrltype": 51,
       "chara": 24355,
       "equip_l": 0,
-      "equip_r": 1558,
+      "equip_r": 0,
       "fight_name": "aston_btl05_0300_000_19",
       "human_name": "Suga",
       "tags": [
@@ -5514,7 +5585,7 @@
       "ctrltype": 51,
       "chara": 24351,
       "equip_l": 0,
-      "equip_r": 1558,
+      "equip_r": 0,
       "fight_name": "aston_btl05_0300_000_20",
       "human_name": "Nishimoto",
       "tags": [
@@ -5526,7 +5597,7 @@
       "ctrltype": 51,
       "chara": 24352,
       "equip_l": 0,
-      "equip_r": 1558,
+      "equip_r": 0,
       "fight_name": "aston_btl05_0300_000_21",
       "human_name": "Ota",
       "tags": [
@@ -6018,7 +6089,7 @@
       "ctrltype": 3,
       "chara": 23928,
       "equip_l": 0,
-      "equip_r": 1558,
+      "equip_r": 0,
       "fight_name": "aston_lng_btl03_0150_000_1",
       "human_name": "Konishi",
       "tags": [
@@ -6030,7 +6101,7 @@
       "ctrltype": 3,
       "chara": 23923,
       "equip_l": 0,
-      "equip_r": 1558,
+      "equip_r": 0,
       "fight_name": "aston_lng_btl03_0150_000_2",
       "human_name": "Kawase",
       "tags": [
@@ -6090,7 +6161,7 @@
       "ctrltype": 51,
       "chara": 23935,
       "equip_l": 0,
-      "equip_r": 1558,
+      "equip_r": 0,
       "fight_name": "aston_lng_btl03_0200_000_6",
       "human_name": "Saito",
       "tags": [
@@ -6102,7 +6173,7 @@
       "ctrltype": 51,
       "chara": 23934,
       "equip_l": 0,
-      "equip_r": 1558,
+      "equip_r": 0,
       "fight_name": "aston_lng_btl03_0200_000_7",
       "human_name": "Hayashida",
       "tags": [
@@ -6570,7 +6641,7 @@
       "ctrltype": 51,
       "chara": 24547,
       "equip_l": 0,
-      "equip_r": 1558,
+      "equip_r": 0,
       "fight_name": "aston_side_btl03_0400_000_5",
       "human_name": "Nishiyama",
       "tags": [
@@ -10221,7 +10292,22 @@
       "human_name": "Sugar",
       "tags": [
         "enemy",
-        "special"
+        "special",
+        "invalid"
+      ]
+    },
+        {
+      "fight_id": 6580,
+      "ctrltype": 85,
+      "chara": 23320,
+      "equip_l": 0,
+      "equip_r": 0,
+      "fight_name": "aston_btl02_0600_000_3",
+      "human_name": "Cream",
+      "tags": [
+        "enemy",
+        "special",
+        "invalid"
       ]
     },
     {
