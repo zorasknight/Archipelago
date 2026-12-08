@@ -5,7 +5,10 @@
     "timeline_secondary": 1,
     "timeline_clock": 35,
     "value": 0,
-    "item_key": 6315
+    "item_key": 6315,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Hornet Unlock",
@@ -13,7 +16,10 @@
     "timeline_secondary": 9,
     "timeline_clock": 7,
     "value": 0,
-    "item_key": 6316
+    "item_key": 6316,
+    "lock_state": 0,
+    "lock": [8, 22, 17],
+    "unlock": [8, 9, 7]
   },
   {
     "name": "Firefly Unlock",
@@ -21,7 +27,10 @@
     "timeline_secondary": 9,
     "timeline_clock": 11,
     "value": 0,
-    "item_key": 6317
+    "item_key": 6317,
+    "lock_state": 0,
+    "lock": [8, 9, 9],
+    "unlock": [8, 9, 11]
   },
   {
     "name": "Serpent Unlock",
@@ -29,7 +38,10 @@
     "timeline_secondary": 9,
     "timeline_clock": 12,
     "value": 0,
-    "item_key": 6318
+    "item_key": 6318,
+    "lock_state": 0,
+    "lock": [8, 9, 3],
+    "unlock": [8, 9, 13]
   },
   {
     "name": "Yokohama Grapple Permission",
@@ -37,7 +49,10 @@
     "timeline_secondary": 1,
     "timeline_clock": 55,
     "value": 0,
-    "item_key": 6319
+    "item_key": 6319,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Sotenbori Ebisuya Pawn Shop Unlock",
@@ -45,7 +60,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 4,
     "value": 0,
-    "item_key": 6286
+    "item_key": 6286,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Sotenbori Billiard Point Shop Unlock",
@@ -53,7 +71,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 5,
     "value": 0,
-    "item_key": 6287
+    "item_key": 6287,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Sotenbori Wannpark Shop Unlock",
@@ -61,7 +82,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 6,
     "value": 0,
-    "item_key": 6288
+    "item_key": 6288,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Yokohama Sichiya Pawn Shop Unlock",
@@ -69,7 +93,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 7,
     "value": 0,
-    "item_key": 6289
+    "item_key": 6289,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Yokohama Lovemagic Shop Unlock",
@@ -77,7 +104,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 8,
     "value": 0,
-    "item_key": 6290
+    "item_key": 6290,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Yokohama Shogi Point Shop Unlock",
@@ -85,7 +115,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 9,
     "value": 0,
-    "item_key": 6291
+    "item_key": 6291,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Sotenbori Shogi Point Shop Unlock",
@@ -93,7 +126,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 10,
     "value": 0,
-    "item_key": 6292
+    "item_key": 6292,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Sotenbori Golf Point Shop Unlock",
@@ -101,7 +137,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 11,
     "value": 0,
-    "item_key": 6293
+    "item_key": 6293,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Sotenbori Gambling Hall Point Shop Unlock",
@@ -109,7 +148,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 12,
     "value": 0,
-    "item_key": 6294
+    "item_key": 6294,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Yokohama Gambling Hall Point Shop Unlock",
@@ -117,7 +159,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 13,
     "value": 0,
-    "item_key": 6295
+    "item_key": 6295,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Colosseum Gambling Hall Point Shop Unlock",
@@ -125,7 +170,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 14,
     "value": 0,
-    "item_key": 6296
+    "item_key": 6296,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Colosseum Casino Point Shop Unlock",
@@ -133,7 +181,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 15,
     "value": 0,
-    "item_key": 6297
+    "item_key": 6297,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Colosseum Boutique Shop Unlock",
@@ -141,7 +192,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 16,
     "value": 0,
-    "item_key": 6298
+    "item_key": 6298,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Colosseum Boutique VIP Shop Unlock",
@@ -149,7 +203,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 17,
     "value": 0,
-    "item_key": 6299
+    "item_key": 6299,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Mizorogi (Akame house) Shop Unlock",
@@ -157,7 +214,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 18,
     "value": 0,
-    "item_key": 6300
+    "item_key": 6300,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Sotenbori Park Poppo Shop Unlock",
@@ -165,7 +225,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 19,
     "value": 0,
-    "item_key": 6301
+    "item_key": 6301,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Sotenbori South Poppo Shop Unlock",
@@ -173,7 +236,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 20,
     "value": 0,
-    "item_key": 6302
+    "item_key": 6302,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Sotenbori North Poppo Shop Unlock",
@@ -181,7 +247,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 21,
     "value": 0,
-    "item_key": 6303
+    "item_key": 6303,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Yokohama Poppo Shop Unlock",
@@ -189,7 +258,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 22,
     "value": 0,
-    "item_key": 6304
+    "item_key": 6304,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Sotenbori Kukuru Shop Unlock",
@@ -197,7 +269,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 23,
     "value": 0,
-    "item_key": 6305
+    "item_key": 6305,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Sotenbori Tsuruha Shop Unlock",
@@ -205,7 +280,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 24,
     "value": 0,
-    "item_key": 6306
+    "item_key": 6306,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Sotenbori Hiratai Shop Unlock",
@@ -213,7 +291,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 25,
     "value": 0,
-    "item_key": 6307
+    "item_key": 6307,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Sotenbori Shigano Shop Unlock",
@@ -221,7 +302,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 26,
     "value": 0,
-    "item_key": 6308
+    "item_key": 6308,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Yokohama Smilewagon Shop Unlock",
@@ -229,7 +313,10 @@
     "timeline_secondary": 12,
     "timeline_clock": 27,
     "value": 0,
-    "item_key": 6309
+    "item_key": 6309,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Yokohama Ichiban Confections Shop Unlock",
@@ -237,6 +324,9 @@
     "timeline_secondary": 12,
     "timeline_clock": 28,
     "value": 0,
-    "item_key": 6310
+    "item_key": 6310,
+    "lock_state": 0,
+    "lock": [],
+    "unlock": []
   }
 ]
