@@ -92,6 +92,8 @@ OPTION_EXPORT_MAP = {
     "boss_randomizer": "boss_randomizer",
     "boss_risk": "boss_risk",
     "special_risk": "special_risk",
+    "ability_key": "ability_key",
+    "grapple_key": "grapple_key",
     "hint": "hint"
 }
 
