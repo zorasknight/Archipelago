@@ -174,6 +174,9 @@ class YakuzaGaiden(World):
                 "shogi_modifier", 
                 "pocket_circuit_modifier", 
                 "akame_shop_modifier",
+                "hint",
+                "grapple_key",
+                "ability_key"
             )
         }
     

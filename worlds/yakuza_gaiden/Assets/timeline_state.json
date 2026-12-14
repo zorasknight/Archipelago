@@ -12,36 +12,36 @@
   },
   {
     "name": "Hornet Unlock",
-    "timeline_primary": 8,
-    "timeline_secondary": 9,
-    "timeline_clock": 7,
+    "timeline_primary": 1,
+    "timeline_secondary": 12,
+    "timeline_clock": 29,
     "value": 0,
     "item_key": 6316,
     "lock_state": 0,
-    "lock": [8, 22, 17],
-    "unlock": [8, 9, 7]
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Firefly Unlock",
-    "timeline_primary": 8,
-    "timeline_secondary": 9,
-    "timeline_clock": 11,
+    "timeline_primary": 1,
+    "timeline_secondary": 12,
+    "timeline_clock": 30,
     "value": 0,
     "item_key": 6317,
     "lock_state": 0,
-    "lock": [8, 9, 9],
-    "unlock": [8, 9, 11]
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Serpent Unlock",
-    "timeline_primary": 8,
-    "timeline_secondary": 9,
-    "timeline_clock": 12,
+    "timeline_primary": 1,
+    "timeline_secondary": 12,
+    "timeline_clock": 31,
     "value": 0,
     "item_key": 6318,
     "lock_state": 0,
-    "lock": [8, 9, 3],
-    "unlock": [8, 9, 13]
+    "lock": [],
+    "unlock": []
   },
   {
     "name": "Yokohama Grapple Permission",
@@ -335,7 +335,7 @@
     "timeline_secondary": 2,
     "timeline_clock": 68,
     "value": 1,
-    "item_key": 0,
+    "item_key": 100,
     "lock_state": 0,
     "lock": [],
     "unlock": []
@@ -346,7 +346,7 @@
     "timeline_secondary": 22,
     "timeline_clock": 4,
     "value": 1,
-    "item_key": 0,
+    "item_key": 101,
     "lock_state": 0,
     "lock": [],
     "unlock": []

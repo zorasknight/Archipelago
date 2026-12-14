@@ -12988,8 +12988,8 @@
         "12": {
           "akame_present": {
             "table": {
-              "ROW_COUNT": 29,
-              "COLUMN_COUNT": 29,
+              "ROW_COUNT": 32,
+              "COLUMN_COUNT": 32,
               "TEXT_COUNT": 0,
               "ROW_VALIDATOR": 0,
               "COLUMN_VALIDATOR": 0,
@@ -13030,7 +13030,10 @@
                 "aston_s_hiratai": "1",
                 "aston_s_shigano": "1",
                 "aston_y_smilewagon": "1",
-                "aston_y_ichibann": "1"
+                "aston_y_ichibann": "1",
+                "hornet_unlock": "1",
+                "hornet_unlock": "1",
+                "hornet_unlock": "1"
               },
               "columnTypes": {
                 "": -1,
@@ -13061,7 +13064,10 @@
                 "aston_s_hiratai": 6,
                 "aston_s_shigano": 6,
                 "aston_y_smilewagon": 6,
-                "aston_y_ichibann": 6
+                "aston_y_ichibann": 6,
+                "hornet_unlock": 6,
+                "firefly_unlock": 6,
+                "serpent_unlock": 6
 
               },
               "COLUMN_INDICES": [
@@ -13093,6 +13099,9 @@
                 26,
                 27,
                 28,
+                29,
+                30,
+                31,
                 0
               ],
               "0": {
@@ -13979,6 +13988,27 @@
                   "aston_y_ichibann": "1",
                   "reARMP_isValid": "1",
                   "reARMP_rowIndex": 28
+                }
+              },
+              "29": {
+                "hornet_unlock_key": {
+                  "hornet_unlock": "1",
+                  "reARMP_isValid": "1",
+                  "reARMP_rowIndex": 3
+                }
+              },
+              "30": {
+                "firefly_unlock_key": {
+                  "firefly_unlock": "1",
+                  "reARMP_isValid": "1",
+                  "reARMP_rowIndex": 3
+                }
+              },
+              "31": {
+                "serpent_unlock_key": {
+                  "serpent_unlock": "1",
+                  "reARMP_isValid": "1",
+                  "reARMP_rowIndex": 3
                 }
               }
             },
