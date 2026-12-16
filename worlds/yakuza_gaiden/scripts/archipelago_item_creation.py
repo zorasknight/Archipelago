@@ -64,12 +64,15 @@ def main(base_dir=None):
 
     def get_quality_icon(item_quality):
         if item_quality == "useful":
-            return 12174
+            return 7510
 
-        if item_quality in ("progression", "trap"):
-            return 12173
+        if item_quality == "progression":
+            return 7508
 
-        return 5926
+        if item_quality == "trap":
+            return 6397
+
+        return 6415
 
 
     def get_quality_explanation(item_quality):
