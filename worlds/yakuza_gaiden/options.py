@@ -632,7 +632,7 @@ class EnemyHPMult(Range):
     note: This is overidden by the "Randomize Enemy Stats" option, as this is a single multiplier for all enemies.
     """
 
-    display_name = "Enemy HP Multiplier"
+    display_name = "Enemy HP Percent Multiplier"
 
     range_start = 10
     range_end = 300
@@ -646,7 +646,7 @@ class EnemyAttackMult(Range):
     note: This is overidden by the "Randomize Enemy Stats" option, as this is a single multiplier for all enemies.
     """
 
-    display_name = "Enemy Attack Multiplier"
+    display_name = "Enemy Attack Percent Multiplier"
 
     range_start = 10
     range_end = 300
