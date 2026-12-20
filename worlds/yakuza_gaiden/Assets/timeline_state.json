@@ -348,7 +348,7 @@
     "value": 1,
     "item_key": 101,
     "lock_state": 0,
-    "lock": [],
-    "unlock": []
+    "lock": [8,22,2],
+    "unlock": [8,22,4]
   }
 ]
