@@ -628,7 +628,7 @@ class ResistMax(Range):
 
 class EnemyHPMult(Range):
     """
-    Determines the multiplier to use for Enemy HP. 
+    Determines the multiplier to use for Enemy HP. ( 100 = 1.0, 50 = .5) 
     note: This is overidden by the "Randomize Enemy Stats" option, as this is a single multiplier for all enemies.
     """
 
