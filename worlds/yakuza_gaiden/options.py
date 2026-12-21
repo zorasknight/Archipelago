@@ -243,7 +243,7 @@ class Golf(Toggle):
 class Casino(Toggle):
     """
     Enables the randomization of the Casino Point Shops.
-    Only randomizes Casino Point Shop rewards, This includes Yokohama, Sotenbori, and Colossuem. If "Enable Minigame Reward Rando" is off, this setting is ignored.
+    Only randomizes Casino Point Shop rewards, This includes Yokohama, Sotenbori, and Colosseum. If "Enable Minigame Reward Rando" is off, this setting is ignored.
     """
 
     display_name = "Enable Casino Point Shop Rando"

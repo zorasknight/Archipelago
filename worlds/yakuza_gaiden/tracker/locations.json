@@ -384,7 +384,7 @@
         "name": "CoinlockerA5 Sunshine planter", "sections": [ { "name": "[So] CoinlockerA5 Sunshine planter" } ], "map_locations": [ { "map": "sotenbori", "x": 480, "y": 1290 } ]
     },
     {
-        "name": "CoinlockerB5 North ledge near fountains", "sections": [ { "name": "[Co] CoinlockerB5 North ledge near fountains" } ], "map_locations": [ { "map": "colosseum", "x": 860, "y": 600 } ]
+        "name": "CoinlockerB5 South ledge near Gambling Hall fountains", "sections": [ { "name": "[Co] CoinlockerB5 South ledge near fountains" } ], "map_locations": [ { "map": "colosseum", "x": 860, "y": 600 } ]
     },
     {
         "name": "CoinlockerC5 Rickshaw stop shelf", "sections": [ { "name": "[Co] CoinlockerC5 Rickshaw stop shelf" } ], "map_locations": [ { "map": "colosseum", "x": 620, "y": 450 } ]
